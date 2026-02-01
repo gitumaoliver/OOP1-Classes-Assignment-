@@ -1,0 +1,41 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+class Car {
+private:
+    string brand;   //  Brand
+    string model;   // Model
+    float price;         //  Price
+    float mileage;       //  Mileage
+
+public:
+    void  const setDetails (const string& b, const string& m, float p, float mi) {
+        brand = b;
+        model = m;
+        price = p;
+        mileage = mi;
+    }
+
+    void CarDetails()  {
+        cout << "Car Brand: " << brand << endl;
+       cout << "Car Model: " << model << endl;
+      cout << "Car Price: $" << price << endl;
+        cout << "Car Mileage: " << mileage << " miles" << endl;
+    }
+};
+
+int main() {
+
+    Car Car1, Car2,Car3;
+    
+    Car1.setDetails("Subaru", "impreza", 1400000.00, 15000);
+    Car2.setDetails("Toyota", "Supra", 2400000.00, 15000);
+    Car3.setDetails("Nissan", "GTR", 2400000.00, 15000);
+   
+    Car1.CarDetails();
+    Car2.CarDetails();
+    Car3.CarDetails();
+
+    return 0;
+}
